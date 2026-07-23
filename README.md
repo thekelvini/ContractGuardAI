@@ -1,5 +1,8 @@
 # ContractGuard AI 
 
+Visit using the link: https://mycontractguardai.streamlit.app
+
+
 ContractGuard AI reviews commercial contracts and provides a contract-specific chatbot after analysis.
 
 ## Features
