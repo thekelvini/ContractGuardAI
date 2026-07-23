@@ -1,6 +1,6 @@
-# ContractGuard AI v2
+# ContractGuard AI 
 
-ContractGuard AI v2 reviews commercial contracts and provides a contract-specific chatbot after analysis.
+ContractGuard AI reviews commercial contracts and provides a contract-specific chatbot after analysis.
 
 ## Features
 
@@ -24,7 +24,7 @@ ContractGuard AI v2 reviews commercial contracts and provides a contract-specifi
 
 Extract the ZIP file.
 
-Open the `ContractGuardAI_v2` folder in VS Code.
+Open the `ContractGuardAI` folder in VS Code.
 
 ## Create the virtual environment
 

@@ -572,6 +572,7 @@ for key, default in {
 
 with st.sidebar:
     st.markdown("## ⚖️ ContractGuard AI")
+    st.caption("DEVELOP BY: Caleb Adewale, Kelvin Iyenoma, Donal Rahill | Natasha Chewe Mulenga.")
     st.caption("Contract intelligence for freelancers and small businesses.")
     st.caption("DISCLAIMER: Not a substitute for legal advice.")
     st.divider()
